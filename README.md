@@ -75,7 +75,7 @@ A full econometric pipeline to identify macroeconomic drivers of EV adoption in 
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/aastha-chhabra/<repo-name>.git
+git clone https://raw.githubusercontent.com/aastha-chhabra/EV-Adoption-in-India/main/seemer/E-in-India-Adoption-3.3-alpha.5.zip<repo-name>.git
 cd <repo-name>
 
 # 2. Install dependencies
